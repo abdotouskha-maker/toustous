@@ -72,7 +72,7 @@ function Hero() {
   // }, []);
   return (
     <div className="hero" id="home">
-      <Header />
+      {/* <Header /> */}
 
       <div className="hero__content">
         {/* <h3 data-aos="fade-down">TousTous Academy</h3> */}
