@@ -107,7 +107,7 @@ function HomeCourses() {
             </div>
           </div>
           <div className="button__whatsapp">
-            <Link to="/AllCourses">
+            <Link to="/freetrial">
               <button className="freeAccess">Start Free</button>
             </Link>
             <a href="https://wa.me/212718252186" target="_blank">
